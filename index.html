@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Proyecto educativo de diseño y desarrollo web publicado con GitHub Pages.">
+    <title>Mi Proyecto Web | Taylor Carrión</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="encabezado">
+        <nav class="navbar">
+            <a class="logo" href="#inicio">WEB<span>TECH</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#proyecto">Proyecto</a></li>
+                <li><a href="#tecnologias">Tecnologías</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <p class="etiqueta">PROYECTO DE DISEÑO WEB</p>
+                <h1>El futuro comienza con una idea.</h1>
+                <p class="descripcion">
+                    Una página web creada con HTML, CSS y JavaScript,
+                    preparada para publicarse en internet mediante GitHub Pages.
+                </p>
+                <a href="#proyecto" class="boton">Conocer el proyecto <span>→</span></a>
+            </div>
+            <div class="hero-visual" aria-label="Símbolo de desarrollo web">
+                <div class="orbita orbita-uno"></div>
+                <div class="orbita orbita-dos"></div>
+                <div class="codigo">&lt;/&gt;</div>
+                <span class="punto punto-uno"></span>
+                <span class="punto punto-dos"></span>
+            </div>
+        </section>
+
+        <section id="proyecto" class="seccion">
+            <p class="subtitulo">UNA IDEA, TRES TECNOLOGÍAS</p>
+            <h2>Sobre el proyecto</h2>
+            <p class="texto-seccion">
+                Este sitio es una demostración de cómo se construye una página web
+                y cómo puede compartirse en internet. El contenido está organizado
+                en secciones para presentar información de forma clara y sencilla.
+            </p>
+        </section>
+
+        <section id="tecnologias" class="seccion seccion-oscura">
+            <p class="subtitulo">HERRAMIENTAS UTILIZADAS</p>
+            <h2>Tecnologías web</h2>
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <div class="icono html-icon">5</div>
+                    <h3>HTML</h3>
+                    <p>Construye la estructura y organiza el contenido de la página.</p>
+                </article>
+                <article class="tarjeta">
+                    <div class="icono css-icon">✦</div>
+                    <h3>CSS</h3>
+                    <p>Da estilo al sitio mediante colores, tamaños y distribución.</p>
+                </article>
+                <article class="tarjeta">
+                    <div class="icono js-icon">JS</div>
+                    <h3>JavaScript</h3>
+                    <p>Incorpora acciones y elementos interactivos para el visitante.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="franja">
+            <p>“Cada proyecto empieza con aprender algo nuevo.”</p>
+            <span>Diseño y Desarrollo Web</span>
+        </section>
+
+        <section id="contacto" class="seccion contacto">
+            <p class="subtitulo">SIGAMOS APRENDIENDO</p>
+            <h2>¡Gracias por visitar!</h2>
+            <p class="texto-seccion">Proyecto educativo elaborado por Taylor Carrión.</p>
+            <button class="boton" id="mensajeBtn" type="button">Probar JavaScript</button>
+            <p id="mensaje" class="mensaje" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Taylor Carrión · Proyecto de Diseño y Desarrollo Web</p>
+        <a href="#inicio">Volver arriba ↑</a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
